@@ -1,0 +1,88 @@
+# --- Secrets & env files ---
+.env
+.env.*
+!.env.example
+.secrets/
+*.key
+*.pem
+*.crt
+
+# Optional private doc source overrides
+docs_sources.local.yaml
+docs_sources.private.yaml
+
+# --- Python build artifacts ---
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+*.egg
+.python-version
+
+# Virtualenvs
+.venv/
+venv/
+env/
+ENV/
+
+# --- Testing & tooling caches ---
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.pytest_cache/
+.tox/
+.nox/
+.mypy_cache/
+.pyre/
+.pytype/
+ruff_cache/
+
+# --- Logs & temp ---
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+*.pid
+
+# --- Crawler / data caches & outputs ---
+crawler/.cache/
+crawler/.crawlstate/
+crawler/.rate_limit/
+crawler/cache/
+crawler/output/
+data/
+!data/.gitkeep
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+.ropeproject/
+
+# --- OS cruft ---
+.DS_Store
+.DS_Store?
+Icon?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Shell helpers ---
+scripts/*.sh.local
+scripts/*.sh.env
+
+# --- (Optional) Docker local overrides ---
+.docker/
+docker-compose.override.yml
+*.env.docker

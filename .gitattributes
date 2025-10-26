@@ -1,0 +1,10 @@
+# Force LF for code & configs
+*.py      text eol=lf
+*.sh      text eol=lf
+*.yaml    text eol=lf
+*.yml     text eol=lf
+*.md      text eol=lf
+*.toml    text eol=lf
+*.json    text eol=lf
+.env*     text eol=lf
+.gitignore text eol=lf
